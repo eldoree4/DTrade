@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.env
+
+# Logs and cache
+logs/
+__pycache__/
+
+# Keys and secrets
+*.key
+*.secret
+credentials.json
+
+# OS junk
+.DS_Store
+Thumbs.db
